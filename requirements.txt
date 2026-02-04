@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+
+numpy
+scikit-learn
+joblib
+
+librosa
+soundfile
+pydub
